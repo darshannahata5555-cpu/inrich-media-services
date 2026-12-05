@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Services · Inrich Media</title>
-<meta name="description" content="Websites, web apps, CRMs, clinic systems, dashboards, AI lead automation, branding, packaging and merchandise. From Inrich Media, Pune.">
+<meta name="description" content="Websites, web apps, CRMs, clinic systems, dashboards, AI lead automation and performance ads. From Inrich Media, Pune.">
 <meta name="theme-color" content="#ececea">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,6 +267,19 @@ em{font-family:var(--it);font-style:italic;font-weight:300;letter-spacing:-.02em
 @media(max-width:600px){.rail .ph,.rail .list{height:210px}.rail .list{flex-basis:240px;padding:20px}.rail .list b{font-size:28px}.rb{width:44px;height:44px}.rail-h h3{font-size:32px}}
 
 /* chapter: grow */
+.am{background:#1b1b1b;border:1px solid #ffffff1f;border-radius:20px;padding:clamp(18px,2.4vw,30px);display:grid;gap:22px}
+.am-top{display:flex;justify-content:space-between;gap:12px;font-size:14px}.am-top b{font-weight:500}.am-top span{color:#8e8e88;font-size:12px}
+.am-k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.am-k div{background:#ffffff0a;border:1px solid #ffffff14;border-radius:14px;padding:16px}
+.am-k small,.am-src small{display:block;color:#8e8e88;font-size:12px;margin-bottom:6px}
+.am-k b{font-weight:500;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.04em;line-height:1}
+.am-src{display:grid;gap:10px}
+.am-r{display:grid;grid-template-columns:110px minmax(0,1fr) 40px;gap:12px;align-items:center;font-size:13px}
+.am-r i{height:10px;border-radius:9px;background:#ffffff14;position:relative;overflow:hidden}
+.am-r i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--red);border-radius:inherit}
+.am-r em{font-family:var(--sans);font-style:normal;font-weight:400;letter-spacing:0;text-align:right;color:#b5b5b0}
+.am-f{display:flex;align-items:center;gap:10px;font-size:13px;color:#b5b5b0;border-top:1px solid #ffffff14;padding-top:16px}
+.am-f .dot{width:8px;height:8px;background:var(--red);flex:none}
 .grow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
 .collage{position:relative;aspect-ratio:1/1.02}
 .collage img{position:absolute;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.45);object-fit:cover}
@@ -277,7 +290,7 @@ em{font-family:var(--it);font-style:italic;font-weight:300;letter-spacing:-.02em
 .svl li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:20px 0;border-bottom:1px solid color-mix(in srgb,var(--paper) 18%,transparent)}
 .svl b{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.05}
 .svl p{font-size:15px;opacity:.72}
-@media(max-width:900px){.grow{grid-template-columns:minmax(0,1fr)}.collage{max-width:560px}}
+@media(max-width:900px){.grow{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.svl li{grid-template-columns:minmax(0,1fr);gap:4px}}
 
 /* work */
@@ -393,7 +406,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 
 <header class="hd" id="hd">
   <a class="hd-name" href="#top" aria-label="Back to top"><span class="en">inrich<sup>®</sup></span><span class="sub">Services</span></a>
-  <nav aria-label="Sections"><a href="#build">Build</a><a href="#automate">Automate</a><a href="#brand">Brand</a><a href="#grow">Grow</a><a href="#work">Work</a></nav>
+  <nav aria-label="Sections"><a href="#build">Build</a><a href="#automate">Automate</a><a href="#grow">Grow</a><a href="#work">Work</a></nav>
   <div class="hd-r">
     <button class="pill pill-line menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
     <a class="pill pill-ink" href="#contact">Start a project</a>
@@ -402,10 +415,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <div class="menu" id="menu" aria-hidden="true">
   <a class="big" href="#build"><span>01</span>Build</a>
   <a class="big" href="#automate"><span>02</span>Automate</a>
-  <a class="big" href="#brand"><span>03</span>Brand</a>
-  <a class="big" href="#grow"><span>04</span>Grow</a>
-  <a class="big" href="#work"><span>05</span>Work</a>
-  <a class="big" href="#contact"><span>06</span>Contact</a>
+  <a class="big" href="#grow"><span>03</span>Grow</a>
+  <a class="big" href="#work"><span>04</span>Work</a>
+  <a class="big" href="#contact"><span>05</span>Contact</a>
 </div>
 
 <main id="top">
@@ -416,12 +428,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div>
       <p class="label"><b>00</b> From scribbles to stories ↘</p>
       <h1 id="h1" class="display">One team<br>for your
-        <span class="rot" aria-hidden="true"><span class="rot-col" id="rot"><span>website.</span><span>software.</span><span>AI agents.</span><span>brand.</span><span>packaging.</span><span>merch.</span><span>website.</span></span></span>
-        <span class="sr">website, software, AI agents, brand, packaging and merch.</span>
+        <span class="rot" aria-hidden="true"><span class="rot-col" id="rot"><span>website.</span><span>software.</span><span>CRM.</span><span>AI agents.</span><span>dashboards.</span><span>website.</span></span></span>
+        <span class="sr">website, software, CRM, AI agents and dashboards.</span>
       </h1>
     </div>
     <div class="hero-side" data-reveal>
-      <p>We design and build the websites, software and AI your business runs on, and the brand, packaging and merch your customers can hold. Same team, from first sketch to launch day.</p>
+      <p>We build the websites, software and AI your business runs on, and run the ads that bring customers to it. Same team, from first call to launch day.</p>
       <div class="btns"><a class="pill pill-ink pill-lg" href="#contact">Start a project <span class="ar">→</span></a><a class="pill pill-line pill-lg" href="#index">What we make</a></div>
     </div>
   </div>
@@ -437,14 +449,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <section class="idx" id="index" aria-labelledby="idx-h">
   <div class="sh">
     <p class="label"><b>01</b> What do you need?</p>
-    <h2 id="idx-h" class="display" data-split>Four ways<br>we <em>help.</em></h2>
+    <h2 id="idx-h" class="display" data-split>Three ways<br>we <em>help.</em></h2>
     <p data-reveal>Pick the one closest to what you need and jump straight there. Most clients start with one and come back for the rest.</p>
   </div>
   <ol class="rows">
-    <li class="row" data-go="build" data-reveal><span class="n">01</span><span class="t">Build</span><span class="d">Websites, web apps, CRMs, clinic systems, dashboards and ERPs.</span><a class="go" href="#build" aria-label="Go to Build">↓</a><span class="pv"><img src="img/web-veerha.webp" alt="" loading="lazy"></span></li>
-    <li class="row" data-go="automate" data-reveal><span class="n">02</span><span class="t">Automate</span><span class="d">AI agents that answer leads, book meetings and follow up for you.</span><a class="go" href="#automate" aria-label="Go to Automate">↓</a><span class="pv"><img src="img/ads-ssb-square.webp" alt="" loading="lazy"></span></li>
-    <li class="row" data-go="brand" data-reveal><span class="n">03</span><span class="t">Brand</span><span class="d">Logos, identity, packaging, print and merch: hoodies, tees, varsity jackets.</span><a class="go" href="#brand" aria-label="Go to Brand">↓</a><span class="pv"><img src="img/m-cultural-varsity.webp" alt="" loading="lazy"></span></li>
-    <li class="row" data-go="grow" data-reveal><span class="n">04</span><span class="t">Grow</span><span class="d">Meta and Google ads, SEO, social media and ad creatives.</span><a class="go" href="#grow" aria-label="Go to Grow">↓</a><span class="pv"><img src="img/soc-promptwars.webp" alt="" loading="lazy"></span></li>
+    <li class="row" data-go="build" data-reveal><span class="n">01</span><span class="t">Build</span><span class="d">Websites, web apps, CRMs, clinic systems, dashboards and ERPs.</span><a class="go" href="#build" aria-label="Go to Build">↓</a><span class="pv"><img src="img/web-splayed.webp" alt="" loading="lazy"></span></li>
+    <li class="row" data-go="automate" data-reveal><span class="n">02</span><span class="t">Automate</span><span class="d">AI agents that answer leads, book meetings and follow up for you.</span><a class="go" href="#automate" aria-label="Go to Automate">↓</a><span class="pv"><img src="img/web-veerha.webp" alt="" loading="lazy"></span></li>
+    <li class="row" data-go="grow" data-reveal><span class="n">03</span><span class="t">Grow</span><span class="d">Meta and Google ads, landing pages, SEO and tracking.</span><a class="go" href="#grow" aria-label="Go to Grow">↓</a><span class="pv"><img src="img/web-genc.webp" alt="" loading="lazy"></span></li>
   </ol>
 </section>
 
@@ -455,7 +466,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <div class="sh">
     <p class="label"><b>02</b> Build</p>
     <h2 id="b-h" class="display" data-split>Software that runs<br>your <em>business.</em></h2>
-    <p data-reveal>From the website your customers see to the system your team logs into every morning. Designed and coded by the same people, built around how you already work.</p>
+    <p data-reveal>From the website your customers see to the system your team logs into every morning. Planned and built by the same people, around how you already work.</p>
   </div>
   <div class="stack" id="stack">
     <article class="card" style="--i:0">
@@ -574,45 +585,28 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   </div>
 </section>
 
-<!-- BRAND -->
-<section class="chap" id="brand" aria-labelledby="br-h" style="background:var(--paper2)">
-  <div class="sh">
-    <p class="label"><b>04</b> Brand</p>
-    <h2 id="br-h" class="display" data-split>A brand people<br>remember, <em>and hold.</em></h2>
-    <p data-reveal>We create the logo and the whole identity around it, then carry it onto packaging, print, event spaces and things people wear. Everything looks like it came from the same hand.</p>
-  </div>
-  <div class="gal">
-    <div class="gr">
-      <figure class="tile" style="--r:1.778" data-reveal><img src="img/brand-cover.webp" alt="Ascent identity for Scaler School of Technology" loading="lazy"><figcaption><b>Logo &amp; identity</b><span>Name, logo, colours, type and the rules that hold them together</span></figcaption></figure>
-      <figure class="tile" style="--r:.707" data-reveal><img src="img/lumora-p001.webp" alt="Lumora Solar brochure cover" loading="lazy"><figcaption><b>Brochures</b></figcaption></figure>
-    </div>
-    <div class="gr">
-      <figure class="tile" style="--r:1.778" data-reveal><img src="img/brand-type.webp" alt="Ascent type and visual system" loading="lazy"><figcaption><b>Type &amp; colour</b><span>A visual system your team can use</span></figcaption></figure>
-      <figure class="tile" style="--r:1.778" data-reveal><img src="img/brand-merch.webp" alt="Ascent notebook, mugs and tote bag" loading="lazy"><figcaption><b>Products &amp; packaging</b><span>Notebooks, mugs, boxes, labels</span></figcaption></figure>
-    </div>
-    <div class="gr">
-      <figure class="tile" style="--r:2" data-reveal><img src="img/onground-ascent.webp" alt="Ascent banners and standees at the venue entrance" loading="lazy"><figcaption><b>Events &amp; on-ground</b><span>Arches, standees, signage, passes</span></figcaption></figure>
-      <figure class="tile" style="--r:1.778" data-reveal><img src="img/yug-p001.webp" alt="Yugaantar 2026 sponsorship deck cover" loading="lazy"><figcaption><b>Pitch decks</b><span>Sponsor and company decks</span></figcaption></figure>
-    </div>
-    <div class="gal-note" data-reveal><b>Starting from zero, or refreshing?</b><p>We'll build a brand from a blank page, or keep what works in yours and sharpen the rest.</p></div>
-  </div>
-
-  <div class="rail-h"><h3 data-split>Merch, designed and produced.</h3><div class="nav"><button class="rb" id="rPrev" aria-label="Previous">←</button><button class="rb" id="rNext" aria-label="Next">→</button></div></div>
-  <div class="rail" id="rail" tabindex="0" aria-label="Merchandise gallery"></div>
-</section>
-
 <!-- GROW -->
 <section class="chap ink" id="grow" aria-labelledby="g-h" data-dark>
   <div class="sh">
-    <p class="label" style="color:#bbb"><b style="color:#fff">05</b> Grow</p>
+    <p class="label" style="color:#bbb"><b style="color:#fff">04</b> Grow</p>
     <h2 id="g-h" class="display" data-split>Then we help<br>people <em>find it.</em></h2>
-    <p data-reveal>Good work only matters if the right people see it. We make the ads and run them, wired into the same CRM and AI follow-up, so every rupee of spend can be traced to an enquiry.</p>
+    <p data-reveal>A good website only works if the right people see it. We run your ads, wired into the same CRM and AI follow-up, so every rupee of spend can be traced to an enquiry.</p>
   </div>
   <div class="grow">
-    <div class="collage" aria-hidden="true">
-      <img class="c1" src="img/soc-promptwars.webp" alt="" loading="lazy" data-px="0.08">
-      <img class="c2" src="img/ads-ssb-square.webp" alt="" loading="lazy" data-px="0.18">
-      <img class="c3" src="img/pod-hiring.webp" alt="" loading="lazy" data-px="0.28">
+    <div class="am" aria-label="Illustrative ad results dashboard" data-reveal>
+      <div class="am-top"><b>Campaigns · last 30 days</b><span>Illustrative</span></div>
+      <div class="am-k">
+        <div><small>Ad spend</small><b>₹48,200</b></div>
+        <div><small>Leads</small><b>312</b></div>
+        <div><small>Cost per lead</small><b>₹154</b></div>
+        <div><small>Meetings booked</small><b>41</b></div>
+      </div>
+      <div class="am-src"><small>Leads by source</small>
+        <div class="am-r"><span>Meta ads</span><i style="--w:72%"></i><em>198</em></div>
+        <div class="am-r"><span>Google ads</span><i style="--w:44%"></i><em>87</em></div>
+        <div class="am-r"><span>Search &amp; Maps</span><i style="--w:14%"></i><em>27</em></div>
+      </div>
+      <div class="am-f"><span class="dot"></span>Every lead answered by the AI within a minute</div>
     </div>
     <ul class="svl" id="growL"></ul>
   </div>
@@ -621,9 +615,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <!-- WORK -->
 <section class="chap" id="work" aria-labelledby="w-h">
   <div class="sh">
-    <p class="label"><b>06</b> Selected work</p>
+    <p class="label"><b>05</b> Selected work</p>
     <h2 id="w-h" class="display" data-split>Proof, not<br><em>promises.</em></h2>
-    <p data-reveal>Live sites, products, prototypes, decks and merch we've shipped. Open any of them, they're real.</p>
+    <p data-reveal>Live sites, products and prototypes we've shipped. Open any of them, they're real.</p>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Filter work"></div>
   <div class="wk">
@@ -633,13 +627,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
       <div class="pv-cap"><span class="n" id="pvN"></span><span class="t" id="pvT"></span><span class="k" id="pvK"></span></div>
     </div>
   </div>
-  <p class="muted" style="margin-top:28px">More of our branding work: <a class="ulink" href="https://inrichmedia.in/" target="_blank" rel="noopener">inrichmedia.in ↗</a></p>
+  <p class="muted" style="margin-top:28px">More about us: <a class="ulink" href="https://inrichmedia.in/" target="_blank" rel="noopener">inrichmedia.in ↗</a></p>
 </section>
 
 <!-- INDUSTRIES -->
 <section class="chap dark" id="industries" aria-labelledby="i-h" data-dark>
   <div class="sh">
-    <p class="label"><b>07</b> For your industry</p>
+    <p class="label"><b>06</b> For your industry</p>
     <h2 id="i-h" class="display" data-split>What we'd build<br><em>for you.</em></h2>
     <p data-reveal>Not sure where to start? Pick your industry and see the setup we'd usually suggest. Every piece can be taken on its own.</p>
   </div>
@@ -650,7 +644,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <!-- PROCESS + FAQ -->
 <section class="chap" id="process" aria-labelledby="p-h">
   <div class="sh">
-    <p class="label"><b>08</b> How it works</p>
+    <p class="label"><b>07</b> How it works</p>
     <h2 id="p-h" class="display" data-split>Simple, from<br>call to <em>launch.</em></h2>
     <p data-reveal>You always know what's happening, what's next and what it costs. You see the work as it takes shape, not only at the end.</p>
   </div>
@@ -663,9 +657,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <div class="faq">
     <h3 data-split>Questions, answered.</h3>
     <div>
-      <details><summary>Do you design and build, or only design?</summary><p>Both. Design and development happen in the same team, so what you approve is what goes live. The same goes for merch: we design it and handle production files.</p></details>
+      <details><summary>Do you design and build, or only design?</summary><p>Both. Design and development happen in the same team, so what you approve is what goes live.</p></details>
       <details><summary>Can you work with tools we already use?</summary><p>Usually, yes. We connect WhatsApp, Google Sheets, payment gateways, calendars, accounting and CRM tools so your new system fits into how you already work.</p></details>
-      <details><summary>Can you refresh our existing brand instead of starting over?</summary><p>Yes. We start with what already works and what makes you different, then decide together what to keep, sharpen or replace.</p></details>
       <details><summary>How much does it cost?</summary><p>It depends on the scope. Tell us roughly what you need and your budget range, "not sure yet" is a fine answer, and we'll suggest the right build and give you a clear quote.</p></details>
       <details><summary>Do you only work with clients in Pune?</summary><p>No. We're based in Pune and work with clients across Maharashtra, India and beyond, over calls, shared previews and WhatsApp.</p></details>
     </div>
@@ -674,7 +667,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 
 <!-- CONTACT -->
 <section class="cta dark" id="contact" aria-labelledby="c-h" data-dark>
-  <p class="label"><b>09</b> Start a project</p>
+  <p class="label"><b>08</b> Start a project</p>
   <h2 id="c-h" class="display cta-h" data-split style="margin-top:26px">Let's make<br>something <em>real.</em></h2>
   <div class="cta-g">
     <div class="reach" id="reach" data-reveal></div>
@@ -691,7 +684,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   </div>
 </section>
 </main>
-<footer><span id="footL">Design · Technology · AI · Brand</span><span>Pune, India · ©2020–26</span></footer>
+<footer><span id="footL">Websites · Software · AI · Growth</span><span>Pune, India · ©2020–26</span></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
@@ -715,11 +708,11 @@ const C = { email: q.get("email") || DEFAULT_EMAIL, wa: (q.get("wa") || DEFAULT_
 
 /* ---------- content ---------- */
 const reel = [
-  ["web-splayed","Splayed","Product website"],["brand-cover","Ascent","Identity · Techfest '26"],["web-veerha","Veerha","CRM redesign · 99 screens"],
-  ["brand-merch","Ascent","Merchandise & objects"],["web-superdmc","SuperDMC","Platform & dashboard"],["m-cultural-varsity","Cultural Club","Varsity jacket"],
-  ["onground-ascent","Ascent","On-ground branding"],["web-malghe","Malghe Ventures","Website redesign"]
+  ["web-splayed","Splayed","Product website"],["web-veerha","Veerha","CRM redesign · 99 screens"],["web-ascent","Ascent","Event website · Techfest '26"],
+  ["web-superdmc","SuperDMC","Platform & dashboard"],["web-supermatrix","SuperMatrix","Finance website"],["web-acepro","AcePro Advisors","Finance website"],
+  ["web-studio-north","Studio North","Agency website"],["web-malghe","Malghe Ventures","Website redesign"]
 ];
-const marquee = ["Websites","CRMs","Clinic systems","Dashboards","ERPs","Web apps","AI agents","WhatsApp bots","Logos","Brand identity","Packaging","Hoodies","Varsity jackets","Pitch decks","Meta ads","SEO"];
+const marquee = ["Websites","CRMs","Clinic systems","Dashboards","ERPs","Web apps","AI agents","WhatsApp bots","Lead automation","Booking systems","Online stores","Integrations","Meta ads","Google ads","SEO","Analytics"];
 const also = [
   ["Booking & appointments","Online booking for salons, studios and consultants, with calendar sync and reminders."],
   ["Online stores","Catalogue, cart, UPI and card payments, order tracking and shipping."],
@@ -732,7 +725,7 @@ const also = [
   ["Mobile-friendly apps","App-like experiences installed from the browser, no app store needed."],
   ["Integrations","WhatsApp, Razorpay, Google Sheets, Zoho, Tally, Shopify and more, connected."],
   ["Internal tools","Approvals, trackers and reports your team keeps asking for."],
-  ["UI/UX & prototypes","Wireframes, design systems and clickable prototypes before any code."]
+  ["Clickable prototypes","Try the flow with real users before any code is written."]
 ];
 const aiMore = [
   ["WhatsApp & website chatbots","Answer FAQs, share prices and catalogues, capture leads, day and night."],
@@ -744,20 +737,15 @@ const aiMore = [
   ["Automatic reports","Daily sales, ads and team numbers sent to your WhatsApp."],
   ["Workflow automation","Forms, CRM, sheets, email and payments talking to each other."]
 ];
-const merch = [
-  ["m-cultural-varsity","Varsity jacket","Cultural Club"],["m-reinforce-hoodie","Hoodie","Reinforce"],["m-kong-jersey","Jersey","KONG"],
-  ["m-lab0-tee","T-shirt","lab0.ai"],["m-orators-varsity","Varsity jacket","Orators' Society"],["ascent-mugs","Mugs","Ascent"],
-  ["m-tote-ai","Tote bag","Build with AI"],["m-notebook-71","Notebook","Scaler School of Technology"],["m-keychain","Keychain","Name tags"],["brand-passes","Passes & lanyards","Ascent"]
-];
 const grow = [
   ["Meta & Google ads","Campaign setup, targeting and optimisation, connected to the AI lead engine."],
-  ["Ad creatives","Static, carousel, story and video ads in every format a platform asks for."],
-  ["Social media","Content calendar, design and posting for Instagram, LinkedIn and more."],
+  ["Landing pages & funnels","Fast pages built for one offer, so more ad clicks turn into enquiries."],
   ["SEO & local SEO","Rank for what your customers search, and show up on Google Maps."],
-  ["Tracking & analytics","Pixels and dashboards that show which spend brings revenue."]
+  ["Tracking & analytics","Pixels, conversion tracking and dashboards that show which spend brings revenue."],
+  ["Automated reports","Spend, leads and cost per lead sent to your WhatsApp every week."]
 ];
 const work = [
-  ["Ascent","Identity, website, merch and on-ground for Scaler's Techfest '26","Identity · Merch","web-ascent","https://darshannahata5555-cpu.github.io/ascent-website/",["Identity","Websites","Merch"]],
+  ["Ascent","Event website for Scaler's Techfest '26","Event website","web-ascent","https://darshannahata5555-cpu.github.io/ascent-website/",["Websites"]],
   ["Splayed","Product website for an on-device media search app","Product website","web-splayed","https://splayed.ai/",["Websites"]],
   ["Veerha","AI-workforce CRM for hospitality, 99-screen redesign","CRM · Prototype","web-veerha","https://veerha-screens.vercel.app/screens/walkthrough",["Software"]],
   ["SuperDMC","B2B travel platform and agency dashboard","Platform · Prototype","web-superdmc","https://superdmc-redesign.vercel.app/",["Software"]],
@@ -765,28 +753,19 @@ const work = [
   ["AcePro Advisors","Website for a research-led portfolio manager","Finance website","web-acepro","https://darshannahata5555-cpu.github.io/acepro-website/",["Websites"]],
   ["Malghe Ventures","Website redesign for a real estate developer","Real estate","web-malghe","https://darshannahata5555-cpu.github.io/malghe-ventures/",["Websites"]],
   ["Studio North","Website for a media agency","Agency website","web-studio-north","https://studio-north-mu.vercel.app/",["Websites"]],
-  ["GenC","Personal-brand quiz funnel, four versions","Conversion website","web-genc","https://html-link-converter.ashmitknayak.workers.dev/kjc45jks/",["Websites"]],
-  ["Merchandise","Hoodies, varsities, jerseys, tees, totes for Scaler clubs, lab0.ai, KONG","Merch","m-reinforce-hoodie","",["Merch"]],
-  ["Yugaantar 2026","Sponsorship deck and artist posters for a cultural-tech fest","Deck · Posters","yug-p001","",["Print & decks"]],
-  ["Node Zero Labs","Company deck for an AI infrastructure studio","Deck","node-p001","",["Print & decks"]],
-  ["Lumora Solar","Company brochure for a rooftop solar company","Brochure","lumora-p001","",["Print & decks"]],
-  ["Scaler campaigns","Admissions, hackathon and festival campaigns","Social · Ads","soc-promptwars","",["Ads & social"]],
-  ["Scaler School of Business","Meta ad set in five formats for a masterclass","Meta ads","ads-ssb-square","",["Ads & social"]]
+  ["GenC","Personal-brand quiz funnel, four versions","Conversion website","web-genc","https://html-link-converter.ashmitknayak.workers.dev/kjc45jks/",["Websites"]]
 ];
 const industries = {
   "Clinics & healthcare":["Fewer no-shows, more booked patients.",[["Software","Clinic management","Appointments, patient records, prescriptions and billing."],["AI","Lead engine","Meta ad leads answered and booked on WhatsApp."],["AI","Reminders & reviews","Automatic reminders and Google review requests."],["Website","Clinic website","Treatments, doctors and online booking, SEO for your area."]]],
-  "Real estate":["Every site visit tracked, every lead followed up.",[["Website","Project microsites","One page per project with plans, pricing and enquiry."],["Software","Real estate CRM","Units, site visits, brokers and bookings in one place."],["AI","Lead qualifier","Budget, location and timeline checked before your call."],["Brand","Brochures & hoardings","Print, standees and site branding that match."]]],
-  "Restaurants & cafés":["A brand people crave, and orders that flow.",[["Brand","Identity & packaging","Logo, menu design, takeaway packaging and staff tees."],["Website","Menu & ordering","QR menus, online ordering and table reservations."],["Growth","Local SEO & social","Show up on Maps, Instagram content that fills tables."],["AI","Review collection","Happy diners nudged to leave Google reviews."]]],
-  "Education & coaching":["Admissions filled, fees collected, parents informed.",[["Software","Institute management","Admissions, fees, attendance and student portals."],["AI","Enquiry follow-up","Every course enquiry answered and counselled on WhatsApp."],["Growth","Admission campaigns","Meta ads, creatives and landing pages for each intake."],["Brand","Merch & print","Hoodies, notebooks, ID cards and event branding."]]],
-  "D2C & retail":["A brand worth unboxing, and a store that sells.",[["Brand","Identity & packaging","Logo, labels, boxes and the unboxing moment."],["Website","Online store","Catalogue, UPI and card payments, shipping integration."],["Growth","Performance ads","Creatives and Meta/Google campaigns that scale."],["Software","Inventory & orders","Stock, orders and GST invoices synced across channels."]]],
+  "Real estate":["Every site visit tracked, every lead followed up.",[["Website","Project microsites","One page per project with plans, pricing and enquiry."],["Software","Real estate CRM","Units, site visits, brokers and bookings in one place."],["AI","Lead qualifier","Budget, location and timeline checked before your call."],["Automation","Site-visit reminders","Visit confirmations and follow-ups sent on WhatsApp."]]],
+  "Restaurants & cafés":["Full tables, smooth orders.",[["Software","Billing & inventory","Orders, stock and GST billing across outlets."],["Website","Menu & ordering","QR menus, online ordering and table reservations."],["Growth","Local SEO","Show up on Google Maps when people search nearby."],["AI","Review collection","Happy diners nudged to leave Google reviews."]]],
+  "Education & coaching":["Admissions filled, fees collected, parents informed.",[["Software","Institute management","Admissions, fees, attendance and student portals."],["AI","Enquiry follow-up","Every course enquiry answered and counselled on WhatsApp."],["Growth","Admission campaigns","Meta ads and landing pages for each intake."],["Website","Course website","Courses, batches, fees and online enquiries."]]],
+  "D2C & retail":["A store that sells, and stock that adds up.",[["AI","WhatsApp assistant","Answers product questions and follows up on abandoned carts."],["Website","Online store","Catalogue, UPI and card payments, shipping integration."],["Growth","Performance ads","Meta and Google campaigns that scale."],["Software","Inventory & orders","Stock, orders and GST invoices synced across channels."]]],
   "Finance & advisory":["Trust at first glance, leads you can act on.",[["Website","Credible website","Clear, compliant-feeling sites like SuperMatrix and AcePro."],["Software","Client CRM","Clients, portfolios, documents and follow-ups."],["AI","Lead qualifier","Investment size and goals asked before the first call."],["Automation","Reports","Monthly client updates and internal dashboards."]]],
-  "Events & colleges":["One look, from the stage to the hoodie.",[["Brand","Event identity","Name, logo, type and colour, like Ascent and Yugaantar."],["Brand","Merch & passes","Varsities, tees, totes, badges, lanyards."],["Brand","Sponsor decks","Decks that make the case to partners."],["Website","Event website","Schedule, speakers, registrations and passes."]]],
+  "Events & colleges":["Registrations, passes and sponsors, handled online.",[["Website","Event website","Schedule, speakers, registrations and passes, like Ascent."],["Software","Registration & passes","Online sign-ups, payments and QR passes checked at the gate."],["Automation","Attendee updates","Schedules, changes and reminders sent on WhatsApp."],["Software","Sponsor dashboard","Leads, footfall and reports for every sponsor."]]],
   "Manufacturing & trading":["Operations in one system, not twenty sheets.",[["Software","ERP","Purchase, stock, production, sales and accounts connected."],["Software","Dealer portal","Dealers place orders and track dispatches themselves."],["Automation","Reports & alerts","Daily numbers and low-stock alerts on WhatsApp."],["Website","Catalogue website","Products, specs and enquiries for B2B buyers."]]]
 };
-const types = ["Website","Web app / software","CRM / clinic / ERP","Dashboard","AI automation","Logo & branding","Packaging","Merch","Ads & social","Not sure yet"];
-
-/* image shapes (width / height), so every frame matches its picture */
-const RATIO = {"m-cultural-varsity":1.5,"m-reinforce-hoodie":1.5,"m-kong-jersey":1.417,"m-lab0-tee":1.5,"m-orators-varsity":1.5,"ascent-mugs":1.25,"m-tote-ai":.657,"m-notebook-71":.802,"m-keychain":.994,"brand-passes":1.778};
+const types = ["Website","Web app / software","CRM / clinic / ERP","Dashboard","AI automation","Ads & SEO","Not sure yet"];
 
 /* ---------- render ---------- */
 $("#reel").insertAdjacentHTML("afterbegin", reel.map(([k,t,d],i)=>`<figure class="fit${i?"":" on"}" style="--bg:url(img/${k}.webp)"><img src="img/${k}.webp" alt="${esc(t)}: ${esc(d)}" ${i>1?'loading="lazy"':""}></figure>`).join(""));
@@ -794,13 +773,11 @@ const mqRow = marquee.map(m=>`<span>${m}<i>✦</i></span>`).join("");
 $("#mq").innerHTML = mqRow + mqRow;
 $("#also").innerHTML = also.map(([t,d])=>`<div data-reveal><b>${t}</b><p>${d}</p></div>`).join("");
 $("#aiMore").innerHTML = aiMore.map(([t,d],i)=>`<li data-reveal><span>${String(i+1).padStart(2,"0")}</span><div><b>${t}</b><p>${d}</p></div></li>`).join("");
-$("#rail").innerHTML = merch.map(([k,t,c])=>`<figure><div class="ph" style="--r:${RATIO[k]||1.5}"><img src="img/${k}.webp" alt="${t} for ${c}" loading="lazy"></div><figcaption><b style="font-weight:500">${t}</b><span>${c}</span></figcaption></figure>`).join("")
-  + `<div class="list"><b>And more.</b><p>T-shirts, polos, caps, jerseys, varsity jackets, hoodies, totes, notebooks, diaries, mugs, bottles, stickers, lanyards, ID cards, welcome kits and corporate gift boxes.</p></div>`;
 $("#growL").innerHTML = grow.map(([t,d])=>`<li data-reveal><b>${t}</b><p>${d}</p></li>`).join("");
 $("#types").innerHTML = types.map((t,i)=>`<input type="checkbox" id="ty${i}" value="${t}"><label for="ty${i}">${t}</label>`).join("");
 
 /* work list with filters */
-const cats = ["All","Websites","Software","Identity","Merch","Print & decks","Ads & social"];
+const cats = ["All","Websites","Software"];
 let cur = "All", shown = [], act = -1, pvTok = 0;
 const pad2 = n => String(n).padStart(2, "0");
 const hostOf = (u, t) => { try { const x = new URL(u); if (/github\.io$|workers\.dev$/.test(x.host)) return t.toLowerCase().replace(/[^a-z0-9]+/g, "-") + " · live preview"; return (x.host + x.pathname).replace(/\/$/, ""); } catch (e) { return u; } };
@@ -855,13 +832,6 @@ if (reduce) $("#reelP").textContent = "Play";
 /* ---------- index rows click ---------- */
 $$(".row").forEach(r => r.addEventListener("click", e => { if (e.target.closest("a")) return; document.getElementById(r.dataset.go).scrollIntoView({behavior: reduce ? "auto" : "smooth"}); }));
 
-/* ---------- merch rail ---------- */
-const rail = $("#rail");
-const stepRail = d => rail.scrollBy({ left: d * (rail.querySelector("figure").offsetWidth + 14), behavior: reduce ? "auto" : "smooth" });
-$("#rPrev").addEventListener("click", () => stepRail(-1));
-$("#rNext").addEventListener("click", () => stepRail(1));
-rail.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); stepRail(1); } if (e.key === "ArrowLeft") { e.preventDefault(); stepRail(-1); } });
-
 /* ---------- AI steps: switch phone screen ---------- */
 const steps = $$(".st"), scrs = $$(".scr");
 const setStep = i => { steps.forEach((s,j)=>s.classList.toggle("on", j===i)); scrs.forEach((s,j)=>s.classList.toggle("on", j===i)); };
@@ -881,7 +851,7 @@ $$("#menu a").forEach(a => a.addEventListener("click", () => toggleMenu(false)))
 addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) toggleMenu(false); });
 
 /* ---------- contact routing ---------- */
-if (STUDIO) $("#footL").textContent = STUDIO + " · Design · Technology · AI · Brand";
+if (STUDIO) $("#footL").textContent = STUDIO + " · Websites · Software · AI · Growth";
 const reach = [];
 if (C.ref) reach.push(`<div><small>Your point of contact</small>${esc(C.ref)}</div>`);
 if (C.email) reach.push(`<div><small>Email</small><a class="ulink" href="mailto:${esc(C.email)}">${esc(C.email)}</a></div>`);
@@ -930,8 +900,6 @@ else {
       const cards = $$("#stack .card");
       cards.forEach((c, i) => { if (i === cards.length - 1) return; gsap.to(c, { scale: .93 + i * .015, filter: "brightness(.88)", ease: "none", scrollTrigger: { trigger: cards[i+1], start: "top 55%", end: "top 12%", scrub: true } }); });
     }
-    // parallax on brand and grow images
-    $$("[data-px]").forEach(el => { const amt = parseFloat(el.dataset.px) || .08; gsap.fromTo(el, { yPercent: amt * 60 }, { yPercent: -amt * 60, ease: "none", scrollTrigger: { trigger: el.closest("figure,.collage") || el, start: "top bottom", end: "bottom top", scrub: true } }); });
     // process line draws in
     gsap.fromTo("#procLine", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { trigger: "#proc", start: "top 85%", end: "top 40%", scrub: true } });
     ScrollTrigger.refresh();
